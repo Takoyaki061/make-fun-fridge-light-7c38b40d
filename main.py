@@ -7,7 +7,7 @@ falling back to ./entry.txt when /output is not writable locally.
 import os
 
 LINE = (
-    "At 3 a.m. I watched him eat the 'Happy' off the birthday cake, "
+    "I lit him at 3 a.m. eating 'Happy' off the birthday cake, "
     "mumbling 'just fixing the spelling'; at breakfast he'll blame "
     "the toddler, who can't spell Happy."
 )
